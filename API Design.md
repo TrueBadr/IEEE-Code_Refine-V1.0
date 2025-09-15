@@ -1,0 +1,76 @@
+---
+
+excalidraw-plugin: parsed
+tags: [excalidraw]
+
+---
+==⚠  Switch to EXCALIDRAW VIEW in the MORE OPTIONS menu of this document. ⚠== You can decompress Drawing data with the command palette: 'Decompress current Excalidraw file'. For more info check in plugin settings under 'Saving'
+
+
+# Excalidraw Data
+
+## Text Elements
+1. Movies
+a.
+- Post /movies/add_movie
+- { title , Discription , genre }
+b. 
+- GET /movies/movie_id
+- { title , discription , genre }
+
+2. Ratings and Reviews
+a.
+- POST /movies/movie_id/reviews
+- { rating , review }
+b.
+- GET /movies/movie_id/revirews
+- { rating , review }
+
+3. Lists
+a. 
+- POST /users/user_id/lists
+- { title , discription , [ movie1 , movie2 ] }
+b.
+- GET /users/user_id/lists
+- { title , discription , [ movie1 , movie2 ] }
+
+4. Friends
+a.
+- POST /users/user_id/friends
+- { [friend1 , firend2 ] }
+
+
+ ^GcPddIm5
+
+%%
+## Drawing
+```compressed-json
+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=
+```
+%%

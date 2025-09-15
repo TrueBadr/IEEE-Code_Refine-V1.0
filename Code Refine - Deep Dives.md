@@ -1,0 +1,10 @@
+- **Database**
+    - Use **SQLite** (users, movies, lists, ratings) because of relational modeling 
+    - If event logs grow large (activity feed / write-heavy workloads), move those into **MongoDB**
+    - Pattern: use strong transactions when writing reviews (create review + update any aggregated fields in a single transaction).
+- **Caching**
+    - Use **Redis** to cache movie details, popular search results, and frequently accessed user profile data.
+    - Invalidation: when a movie is updated or deleted, invalidate the corresponding cache key.
+- **Search**
+    - Use **Elasticsearch** for indexing (titles, actors, lists) — provides fuzzy search and autocomplete.
+    - Sync strategy: when a movie is added or updated, emit an event to a queue so the search index can be updated asynchronously.
